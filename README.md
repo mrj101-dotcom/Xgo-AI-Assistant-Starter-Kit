@@ -1,6 +1,6 @@
-# Garland AI Assistant Starter Kit — US$49 one-off
+# Xgo AI Assistant Starter Kit — US$49 one-off
 
-By Joel Garland — Garland AI
+By Joel Garland — Xgo AI
 
 A small, original personal-AI-assistant starter template, inspired by
 the idea of a helpful assistant. **It is NOT a copy or clone of Margot,
